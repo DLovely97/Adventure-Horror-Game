@@ -1,0 +1,48 @@
+body {
+  margin: 0;
+  background-image: url(https://media1.tenor.com/m/1WJ26HAt_P4AAAAC/haunted-house.gif);
+  color: rgb(211, 148, 148);
+  background-size: 100vw 100vh ;
+  background-repeat: no-repeat;
+  font-family:  "Jolly Lodger", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 60px;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  flex-flow: column wrap;
+}
+
+#play-btn {
+    background-color: rgb(211, 148, 148);
+   padding-inline: 30px;
+   padding-block: 15px;
+   font-size: 40px;
+   font-weight: 900;
+   font-family: "Jolly Lodger", system-ui;
+}
+
+#play-btn:hover {
+    background-color: black;
+    color: white;
+}
+ #instructions-btn {
+    background-color: rgb(211, 148, 148);
+    margin-top: 15px;
+    padding-inline: 30px;
+    padding-block: 15px;
+    font-size: 40px;
+    font-weight: 900;
+    font-family: "Jolly Lodger", system-ui;
+ }
+
+ #instructions-btn:hover {
+    background-color: rgb(0, 0, 0);
+    color: white;
+ }
+
+#msg {
+    font-size: 45px;
+}
+

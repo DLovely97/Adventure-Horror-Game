@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./css/style.css">
+  <script defer src="./js/app.js"></script>
+  <title>Madness Mansion</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jolly+Lodger&display=swap" rel="stylesheet">
+</head>
+<!-- START SCREEN -->
+<body>
+    <h1>Madness Mansion</h1>
+     <button id="play-btn">Play</button>
+     <button id="instructions-btn">Instructions</button>
+        <p id="msg">
+            
+    You are stuck in a mansion with 3 choices, to find the key and escape, die trying... or go insane<br>
+    Your choices matter. Every "correct" route taken will lead you closer to escaping. Find the key and you are home free!<br>Every wrong choice and you may never see light again.<br>
+    You start off with 40 sanity. An insane desicion will drop it by 10.<br> Lose all sanity and the house takes you.
+    </p>
+    </div>
+
+<!-- GAME -->
+    <div id="game" class="hidden">  
+        <div id="hud">
+            <span id="sanity">Sanity: 40</span>
+        </div>
+         <img id="scene-image" />
+          <p id="story"></p>
+          <div id="choices"></div>
+        </div>
+</body>
+</html>
